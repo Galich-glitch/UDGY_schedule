@@ -1,1 +1,0 @@
-# UDGY_schedule
